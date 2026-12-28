@@ -25,7 +25,7 @@ export const featured = [
   {
     title: "Myra Aesthetics",
     subtitle: "Clinic Management Platform",
-    badge: "Ishvaa Technologies",
+    badge: "UPTOSKILLS",
     link: "https://admin.myraaaesthetics.com/",
     linkText: "Visit site",
     about: [
@@ -64,26 +64,6 @@ export const featured = [
     ],
     tech: ["Python", "Django", "Django REST Framework", "PostgreSQL", "Token Authentication", "Postman"],
   },
-  {
-    title: "Lifeboat",
-    subtitle: "Online Learning Platform",
-    badge: "Ishvaa Technologies",
-    link: "https://lifeboattechnologies.com",
-    linkText: "Visit site",
-    about: [
-      "Lifeboat is an online learning platform designed to deliver structured courses and educational resources through a digital learning environment. It provides learners with access to course content and video-based learning modules.",
-      "I contribute to backend development by working on assigned application modules, focusing on authentication, login workflows, course video modules, API integration, and database interactions.",
-    ],
-    features: [
-      ["User Authentication", "Worked on user authentication and login-related backend workflows."],
-      ["Course Management", "Contributed to backend modules supporting structured courses and learning resources."],
-      ["Video Learning Modules", "Worked on backend functionality related to course video modules."],
-      ["REST API Development", "Contributed to API development and integration."],
-      ["Database Operations", "Worked with PostgreSQL for application data management."],
-      ["Debugging & Collaboration", "Participated in troubleshooting, debugging, and enhancing existing application modules using Git and GitHub."],
-    ],
-    tech: ["Python", "Django", "REST APIs", "PostgreSQL", "Git", "GitHub"],
-  },
 ];
 
 export const otherProjects = [
@@ -95,7 +75,7 @@ export const otherProjects = [
 
 // Timeline items: newest first.
 export const timeline = [
-  { kind: "Work", title: "Python Developer Intern", place: "Ishvaa Technologies", text: "Backend development on real client projects: REST API design, database integration, debugging and feature work with the team." },
+  { kind: "Work", title: "Python Developer Intern", place: "UPTOSKILLS", text: "Backend development on real client projects: REST API design, database integration, debugging and feature work with the team." },
   { kind: "Education", title: "B.Tech, Electronics, Communication and Instrumentation Engineering", place: "Kakatiya Institute of Technology and Science, Warangal", when: "2021 - 2025", text: "CGPA 8.48" },
   { kind: "Education", title: "Intermediate (MPC)", place: "SR Junior College, Waddepally", when: "2019 - 2021", text: "88.2% (883 / 1000)" },
   { kind: "Education", title: "SSC", place: "Bharathi Vidya Bhavan High School, Hanamkonda", when: "2008 - 2019", text: "CGPA 8.83" },
